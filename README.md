@@ -1,0 +1,2 @@
+# Sr-ghost.
+Sou ghost
